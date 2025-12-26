@@ -1,0 +1,16 @@
+{
+  "name": "express-mvc-backend",
+  "version": "1.0.0",
+  "description": "Simple Express MVC backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "Firaol Getu Tadesse",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
